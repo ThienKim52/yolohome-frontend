@@ -23,9 +23,8 @@ const Sidebar = () => {
           <span>Quản lý thiết bị</span>
         </NavLink>
         <NavLink 
-          to="/" 
-          className="nav-item"
-          onClick={() => localStorage.removeItem('user')}
+          to="/logout" 
+          className={({isActive}) => isActive ? "nav-item active" : "nav-item"}
         >
           <div className="icon-wrapper" style={{color: '#28D6AC'}}><LogOut size={24} /></div>
           <span>Đăng xuất</span>

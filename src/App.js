@@ -4,6 +4,7 @@ import Layout from './components/Layout';
 import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
 import DeviceManagement from './pages/DeviceManagement';
+import Logout from './pages/Logout';
 import './App.css';
 
 // Simple ProtectedRoute wrapper
@@ -25,6 +26,7 @@ function App() {
         <Route element={<ProtectedRoute><Layout /></ProtectedRoute>}>
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/devices" element={<DeviceManagement />} />
+          <Route path="/logout" element={<Logout />} />
         </Route>
       </Routes>
     </Router>
